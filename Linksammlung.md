@@ -1,5 +1,5 @@
 # Linksammlung
-[HTML Referenz](https://developer.mozilla.org/de/docs/Web/HTML/Element)  
-[CSS Referenz](https://developer.mozilla.org/de/docs/Web/CSS/CSS_Referenz)  
-[Mozilla Developer Network](https://developer.mozilla.org/de/)  
-[CSS Tricks](https://css-tricks.com/)  
+<a href="https://developer.mozilla.org/de/docs/Web/HTML/Element" target="_blank">HTML Referenz</a><br />
+<a href="https://developer.mozilla.org/de/docs/Web/CSS/CSS_Referenz" target="_blank">CSS Referenz</a><br />
+<a href="https://developer.mozilla.org/de/" target="_blank">Mozilla Developer Network</a><br />
+<a href="https://css-tricks.com/" target="_blank">CSS Tricks</a><br />
